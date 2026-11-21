@@ -4,6 +4,12 @@
 [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
 [![DOI](https://zenodo.org/badge/436989758.svg)](https://zenodo.org/badge/latestdoi/436989758)
 
+<p>
+  <a href="https://buymeacoffee.com/valeman"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+  &nbsp;&nbsp;
+  <a href="https://buymeacoffee.com/valeman"><img src="docs/assets/buymeacoffee-qr.png" alt="QR code for buymeacoffee.com/valeman" width="110"></a>
+</p>
+
 A curated guide to **conformal prediction**, also known as conformal inference. Find tutorials, research papers, Python and R libraries, and runnable examples for prediction intervals, classification sets, time-series forecasting, anomaly detection, and LLM uncertainty. Curated by [Valery Manokhin, PhD][author].
 
 Valery's resources lead each relevant section. The other entries prioritise editorial importance and recent work. 🔥 marks a reviewed core reference. 🕒 marks time-series resources.
