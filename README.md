@@ -30,7 +30,7 @@ Valery's resources lead each relevant section. The other entries prioritise edit
 <!-- Introduction to Conformal Prediction Amazon paperback: add verified direct product URL here. -->
 <!-- Introduction to Conformal Prediction Amazon hardcover: add verified direct product URL here. -->
 
-**[Author website][author]** · [Newsletter][newsletter] · [LinkedIn][linkedin] · [X][twitter]
+**[Author website][author]** · [The Hidden History of Soviet AI (Free Ch. 1–2)][soviet-ai] · [Who Invented Transformers? (Nadaraya 1964)][nadaraya-transformers] · [Newsletter][newsletter] · [LinkedIn][linkedin] · [X][twitter]
 
 ---
 
@@ -1513,6 +1513,8 @@ Use [CITATION.cff](docs/CITATION.cff) or the [Zenodo record](https://doi.org/10.
 - **Research and projects**. [GitHub](https://github.com/valeman) · [ResearchGate](https://www.researchgate.net/profile/Valery-Manokhin) · [Google Scholar](https://scholar.google.com/citations?user=e_AaIGYAAAAJ&hl=en&oi=ao) · [Russian Math Books](https://russianmathbooks.com/) · [Buy Me a Coffee](https://buymeacoffee.com/valeman).
 
 [author]: https://valeriy.ai/
+[soviet-ai]: https://hiddensovietai.com/chapter-2?utm_source=github_awesome_cp&utm_medium=referral&utm_campaign=readme
+[nadaraya-transformers]: https://hiddensovietai.com/who-invented-transformers?utm_source=github_awesome_cp&utm_medium=referral&utm_campaign=readme
 [newsletter]: https://valeriy.ai/newsletter
 [linkedin]: https://www.linkedin.com/in/vmanokhin/
 [twitter]: https://x.com/predict_addict
