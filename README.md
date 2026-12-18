@@ -1,8 +1,14 @@
 # Awesome Conformal Prediction
 
-> **Official Live Home Moved to [ConformalPrediction.com/awesome](https://conformalprediction.com/awesome/)!**
+> **Notice — This GitHub Repository Is Archived & Will No Longer Be Updated.**
 >
-> **Awesome Conformal Prediction** is now actively maintained, automatically synced, and **6-gate audited** on **[ConformalPrediction.com](https://conformalprediction.com/)** — featuring searchable high-impact papers (impact-scored `>= 72/100`), flagship Python libraries (`pyconformal`, `conformalforecasting`), [technical guides](https://conformalprediction.com/guides/), the [24-question FAQ](https://conformalprediction.com/faq/), live benchmarks ([ConformalBenchmark.org](https://conformalbenchmark.org/)), and primary-source forensic audits. This GitHub repository remains online as the archival mirror and citation record.
+> **Awesome Conformal Prediction** has permanently moved to **[ConformalPrediction.com/awesome](https://conformalprediction.com/awesome/)**, where it is automatically updated, searchable with fast BM25 search, and **6-gate audited** (admitting verified high-impact papers scoring `>= 72/100`).
+>
+> Visit **[ConformalPrediction.com](https://conformalprediction.com/)** for:
+> - **[Audited Awesome Conformal Prediction Directory](https://conformalprediction.com/awesome/)** (all new papers, libraries, tutorials, courses & PhD theses)
+> - **[Blazing-Fast `pyconformal` & `conformalforecasting`](https://conformalprediction.com/guides/python-libraries/)** (`106x–8,100x` faster, audited exact)
+> - **[7 In-Depth Technical Guides](https://conformalprediction.com/guides/)** & **[24-Question FAQ](https://conformalprediction.com/faq/)**
+> - **[Live Probabilistic Leaderboards (ConformalBenchmark.org)](https://conformalbenchmark.org/)** & **[Public Evidence Archive](https://conformalprediction.com/#superspreaders)**
 
 [![GitHub stars](https://img.shields.io/github/stars/valeman/awesome-conformal-prediction?style=social)](https://github.com/valeman/awesome-conformal-prediction)
 [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
