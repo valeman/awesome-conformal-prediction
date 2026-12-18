@@ -1,5 +1,9 @@
 # Awesome Conformal Prediction
 
+> **Official Live Home Moved to [ConformalPrediction.com/awesome](https://conformalprediction.com/awesome/)!**
+>
+> **Awesome Conformal Prediction** is now actively maintained, automatically synced, and **6-gate audited** on **[ConformalPrediction.com](https://conformalprediction.com/)** — featuring searchable high-impact papers (impact-scored `>= 72/100`), flagship Python libraries (`pyconformal`, `conformalforecasting`), [technical guides](https://conformalprediction.com/guides/), the [24-question FAQ](https://conformalprediction.com/faq/), live benchmarks ([ConformalBenchmark.org](https://conformalbenchmark.org/)), and primary-source forensic audits. This GitHub repository remains online as the archival mirror and citation record.
+
 [![GitHub stars](https://img.shields.io/github/stars/valeman/awesome-conformal-prediction?style=social)](https://github.com/valeman/awesome-conformal-prediction)
 [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
 [![DOI](https://zenodo.org/badge/436989758.svg)](https://zenodo.org/badge/latestdoi/436989758)
